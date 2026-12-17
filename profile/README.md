@@ -29,7 +29,7 @@ _Note: only repositories with > 0 open alerts are listed. Archived tools are hid
 |------|------|-------|-----:|--------:|-----:|---------:|----:|
 | **Robot Karol** | [Frontend](https://github.com/Campus-Application/robot-karol) |  | 392 | 12 | 203 | 140 | 37 |
 | **Achievement Board** | [Frontend](https://github.com/Campus-Application/Achievement-Board-Frontend) | [🟢](https://github.com/Campus-Application/Achievement-Board-Frontend/actions/runs/41448556626) | 220 | 8 | 109 | 82 | 21 |
-| **BA-Calendar-Tool** | [Frontend](https://github.com/Campus-Application/BA-Calendar-Tool) | [🟢](https://github.com/Campus-Application/BA-Calendar-Tool/actions/runs/24653450758) | 175 | 5 | 69 | 72 | 29 |
+| **BA-Calendar-Tool** | [Frontend](https://github.com/Campus-Application/BA-Calendar-Tool) | [🟢](https://github.com/Campus-Application/BA-Calendar-Tool/actions/runs/24653450758) | 176 | 5 | 69 | 73 | 29 |
 | **SchnuppiTool** | [Frontend](https://github.com/Campus-Application/Schnuppitool_Frontend) | [🟢](https://github.com/Campus-Application/Schnuppitool_Frontend/actions/runs/46658253127) | 129 | 3 | 66 | 55 | 5 |
 | **Jump-In App** | [Repository](https://github.com/Campus-Application/jump-in-konfig) |  | 99 | 7 | 42 | 41 | 9 |
 | **CampBoard** | [Frontend](https://github.com/Campus-Application/CampBoard-Frontend) | [🟢](https://github.com/Campus-Application/CampBoard-Frontend/actions/runs/42580451311) | 90 | 2 | 41 | 40 | 7 |
